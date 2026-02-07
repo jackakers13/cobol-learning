@@ -1,0 +1,1 @@
+cobc -std=ibm -x hello.cob
